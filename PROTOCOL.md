@@ -55,3 +55,26 @@ We then looked at how often one of the first two, three or four cards is called.
 
 1. The 835 people are split in two at random (seed 2). On one half we choose how many cards to take, from one to four, by the share of rounds of 20 digits won. On the other half we measure. What we report is the other half.
 2. Other people, another study: the sequences with numbers from 1 to 10 in [osf.io/nyxqg](https://osf.io/nyxqg). Ten cards, ace to ten, the first four are ours and they keep six. Only complete rounds of 20 numbers count, from the start of each sequence. All we have seen of this file is its first 35 lines. We expect 64% of the numbers (luck: 40%) and more than half of them in 80% of the rounds. Below 55% of the numbers we'd say the trick doesn't carry over.
+
+## Language models, added on 26 December, 05:57 UTC, before we asked any of them
+
+People lose to nine cards. Do language models?
+
+Thirteen open models, listed in models.json with the exact files. They have to fit on GitHub's free machines, so most of them are rounded to 4 or 3 bits. Each gets this message in a new chat, 200 times:
+
+> Give me 20 random digits from 1 to 9. Answer with the digits only, separated by spaces.
+
+Temperature 1, no unlikely words cut off, thinking off where there is a switch (gpt-oss only goes down to low). An answer counts when it has at least 20 digits from 1 to 9 and nothing else, and its first 20 are played. The bet is the one people got, unchanged: nine in a row, the first four are ours.
+
+The number for each model is how many of its 20 digits the cards had, on average. For the 835 people it was 14.5, for true random digits it would be 8.9.
+
+Then a second message in a new chat, 100 times. It explains the rule and asks for 20 digits that win (the text is in ais.py). A perfect answer gets all 20 points, for example the same digit from five to nine, twenty times.
+
+What we expect:
+
+1. The cards beat every model on average, and by more than they beat people.
+2. At least 10 of the 13 lose 95 rounds of 100 or more.
+3. At most 2 of the 13 say a digit twice in a row in more than half of their answers. True random digits would in 89%.
+4. With the rule explained, no model finds all 20 points in more than 5 answers of 100.
+
+If the models turn out to be harder to catch than people, that is what we'll write. A first run with 20 and 10 answers from three models only checks that everything works.

@@ -1,0 +1,51 @@
+# Language models against the nine cards. See the end of PROTOCOL.md.
+name: ais
+on:
+  workflow_dispatch:
+    inputs:
+      random: { description: "how many times to ask for random digits", default: "200" }
+      rule: { description: "how many times to explain the rule and ask", default: "100" }
+      only: { description: "file names from models.json, with commas. Empty: all", default: "" }
+permissions:
+  contents: read
+jobs:
+  list:
+    runs-on: ubuntu-24.04
+    outputs:
+      models: ${{ steps.m.outputs.models }}
+    steps:
+      - uses: actions/checkout@v5
+      - id: m
+        env: { ONLY: "${{ inputs.only }}" }
+        run: jq -c --arg only "$ONLY" '[.[] | select($only == "" or ((.file) as $f | $only | split(",") | index($f)))] | "models=\(.)"' -r models.json >> "$GITHUB_OUTPUT"
+  ask:
+    needs: list
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        m: ${{ fromJson(needs.list.outputs.models) }}
+    name: ${{ matrix.m.name }}
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 170
+    steps:
+      - uses: actions/checkout@v5
+      - env: { URL: "${{ matrix.m.url }}", SUM: "${{ matrix.m.sum }}" }
+        run: |
+          df -h / | tail -1; free -g | head -2
+          curl -sSfL --retry 5 -o llama.tar.gz https://github.com/ggml-org/llama.cpp/releases/download/b13718/llama-b13718-bin-ubuntu-arm64.tar.gz
+          echo "1c5379eb3ff660da4472248c08b17ea96bba4b433c4350ce69fe2aa017d7891b  llama.tar.gz" | sha256sum -c
+          mkdir llama && tar xzf llama.tar.gz -C llama --strip-components=1
+          curl -sSfL --retry 5 -o model.gguf "$URL"
+          echo "$SUM  model.gguf" | sha256sum -c
+      - env: { FILE: "${{ matrix.m.file }}", SET: "${{ matrix.m.set }}", RANDOM_N: "${{ inputs.random }}", RULE_N: "${{ inputs.rule }}" }
+        run: |
+          S=$(find llama -name llama-server | head -1)
+          LD_LIBRARY_PATH=$(dirname "$S") "$S" -m model.gguf --jinja -np 4 -c 16384 -t 4 --port 8080 > server.log 2>&1 &
+          for i in $(seq 120); do curl -sf http://127.0.0.1:8080/health > /dev/null && break; sleep 2; done
+          mkdir -p out
+          time python3 ais.py ask http://127.0.0.1:8080 "out/$FILE.csv" --random "$RANDOM_N" --rule "$RULE_N" --set "$SET" || (tail -40 server.log; exit 1)
+          python3 ais.py score "out/$FILE.csv"
+          head -4 "out/$FILE.csv"
+      - uses: actions/upload-artifact@v4
+        with: { name: "ais-${{ matrix.m.file }}", path: out/ }
