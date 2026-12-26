@@ -22,7 +22,7 @@ jobs:
     needs: list
     strategy:
       fail-fast: false
-      max-parallel: 7
+      max-parallel: 12
       matrix:
         m: ${{ fromJson(needs.list.outputs.models) }}
     name: ${{ matrix.m.name }}
