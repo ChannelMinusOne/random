@@ -1,0 +1,36 @@
+{
+ "other half": {
+  "rounds": 418,
+  "ours": 0.7163875598086125,
+  "won": 375,
+  "even": 15,
+  "lost": 28,
+  "cards": 4
+ },
+ "ten cards, first round": {
+  "rounds": 80,
+  "ours": 0.64,
+  "won": 71,
+  "even": 4,
+  "lost": 5
+ },
+ "ten cards, all rounds": {
+  "rounds": 228,
+  "ours": 0.6100877192982457,
+  "won": 176,
+  "even": 20,
+  "lost": 32
+ },
+ "ten cards, places": [
+  0.154375,
+  0.165,
+  0.164375,
+  0.15625,
+  0.1275,
+  0.101875,
+  0.06375,
+  0.03375,
+  0.016875,
+  0.01625
+ ]
+}

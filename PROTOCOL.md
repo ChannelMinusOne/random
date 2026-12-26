@@ -1,0 +1,57 @@
+# Can the net that couldn't guess π guess you? Protocol
+
+Written on 26 December 2026, 02:05 UTC, before we trained or scored anything on people's digits. All we had looked at by then: how many people are in the file, how long their sequences are, which symbols occur, and the first line.
+
+## Data
+
+851 people were asked to produce 200 digits from 1 to 9, as randomly as they could (Angelike and Musch, *A Comparative Evaluation of Measures to Assess Randomness in Human-Generated Sequences*, 2024, [osf.io/xwzup](https://osf.io/xwzup), CC BY 4.0). We keep the 835 who said afterwards that they had taken part seriously. Their 167,000 digits are used as they are, in order.
+
+## The net
+
+The one from [burnout](https://github.com/ChannelMinusOne/burnout), unchanged: the last 24 digits, one-hot, into 256 ReLU neurons, into 10 outputs. Adam, learning rate 0.002, 1,000 digits per step. It read 100 million digits of π and never beat chance.
+
+Two things have to differ. A person's sequence starts with nothing before it, so the empty places of the 24 are all zeros. And 167,000 digits are few, so the net goes over them more than once, in a new random order of positions each time.
+
+## Main measure
+
+The share of digits it guesses right for people it has never seen. Ten groups of people, drawn at random (seed 1); for each group a new net learns from the other nine and guesses all 200 digits of everyone in the group. Inside the nine, one tenth of the people is held back to decide after how many passes to stop (at most 60, best held-back log loss). One number: right guesses out of 167,000. Chance is 1 in 9, 11.11%.
+
+The interval comes from drawing people again with replacement, 10,000 times.
+
+## Also reported
+
+1. How many people it guesses above 11.11%, and how many clearly above: at least 34 of 200, which pure chance reaches for fewer than 1 person in 100.
+2. The easiest person and the hardest.
+3. A control: the same steps on the authors' file of true random digits (atmospheric noise), as many sequences of the same length.
+4. How far back it needs to look: the same with only the last 1, 2, 4, 8 and 16 digits.
+5. Whether it gets better as it goes on with a person: digits 1 to 20, 21 to 40, and so on.
+6. Rules without a net: always say the digit that hasn't come for the longest time; always say the last digit plus one; a table of which digit follows which, learned from the other nine groups.
+
+## What we expect
+
+- Main measure: 19%. We'd be surprised below 15 or above 25.
+- 90% of people above 11.11%, half of them clearly above.
+- The easiest person above 60%, the hardest below 8%.
+- The control between 10.8 and 11.4%.
+- The longest-missing digit alone gets 16%, last plus one 12%, the table 15%.
+- Looking back 8 digits is almost as good as 24.
+
+If the main measure comes out below 13%, the story is that people are nearly as hard to guess as π, and that is what we'll write.
+
+## The page
+
+A net with the same settings, trained on all 835, guesses the digits a visitor types, before each one is typed. The score is compared with how the 835 did on their first 100 digits when they were in the held-out group. Nothing typed leaves the browser.
+
+## Changes
+
+- 26 December, 02:27 UTC, before the control was run: the file of true random digits holds 830 sequences of 200, not 835. The control uses all 830.
+- 26 December, 02:44 UTC, after seeing the rules without a net and six of the ten groups of the main measure: the net's whole order of guesses is kept too, not only its first guess, so that four guesses of the net can be compared with four cards (below).
+
+## The nine cards, added on 26 December, 02:48 UTC
+
+The rule "always say the digit that hasn't come for the longest time" did much better than we had expected, 23.0% instead of 16%. It can be played with nine cards on a table: ace to nine in a row, and the card of every digit that is said goes to the end. The front card is the guess.
+
+We then looked at how often one of the first two, three or four cards is called. On all 835 people the first four were called 73% of the time (luck: 44%), and in a round of 20 digits they were called more than half the time with 92% of the people. So we have picked this bet after seeing the data. Two checks, written down before running them:
+
+1. The 835 people are split in two at random (seed 2). On one half we choose how many cards to take, from one to four, by the share of rounds of 20 digits won. On the other half we measure. What we report is the other half.
+2. Other people, another study: the sequences with numbers from 1 to 10 in [osf.io/nyxqg](https://osf.io/nyxqg). Ten cards, ace to ten, the first four are ours and they keep six. Only complete rounds of 20 numbers count, from the start of each sequence. All we have seen of this file is its first 35 lines. We expect 64% of the numbers (luck: 40%) and more than half of them in 80% of the rounds. Below 55% of the numbers we'd say the trick doesn't carry over.

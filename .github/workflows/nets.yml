@@ -1,0 +1,31 @@
+# Everything in people.py, side by side on GitHub's machines. The results can be downloaded from the run's page.
+name: nets
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  net:
+    strategy:
+      fail-fast: false
+      matrix:
+        run: ["", "--chance true_random_sequences.csv", "--sees 1", "--sees 2", "--sees 4", "--sees 8", "--sees 16", "--rules"]
+    name: people.py ${{ matrix.run }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: |
+          pip install -q numpy==2.5.5
+          gcc -O3 -march=native -fno-math-errno -shared -fPIC -o fast/step.so fast/step.c
+          lscpu | grep 'Model name'
+          curl -sSfL --retry 5 -o data.csv https://osf.io/download/75wre/
+          curl -sSfL --retry 5 -o true_random_sequences.csv https://osf.io/download/abrp5/
+          sha256sum *.csv
+      - run: python people.py data.csv ${{ matrix.run }} --out out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: out-${{ strategy.job-index }}
+          path: out/*

@@ -1,0 +1,8 @@
+__pycache__/
+*.csv
+*.npz
+*.dll
+*.so
+*.lib
+*.pdb
+!results/*.csv

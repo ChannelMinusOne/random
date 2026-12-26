@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Be random</title>
+<meta name="description" content="Tap 20 random digits. We hold four of the nine, you hold five, and we'll probably win.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; connect-src 'self'; img-src 'self'; style-src 'self'">
+<meta property="og:title" content="Be random">
+<meta property="og:description" content="Tap 20 random digits. We hold four of the nine, you hold five, and we'll probably win.">
+<meta property="og:image" content="https://channelminusone.github.io/random/card.png">
+<meta property="og:url" content="https://channelminusone.github.io/random/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css?1">
+</head>
+<body>
+<main>
+<header><i class="bars" aria-hidden="true"></i><a href="https://channelminusone.github.io/">CH −1</a></header>
+
+<h1>Be random</h1>
+
+<section id="play">
+<p>Tap 20 digits, as randomly as you can. Before each one we take four of the nine digits for ourselves and leave you the other five. Whoever has the digit you tap gets the point.</p>
+<div id="keys" translate="no"></div>
+<div id="dots" role="img" aria-label="0 of 20"></div>
+<p class="small" id="skip"><button class="link">Just tell me how it works</button></p>
+</section>
+
+<section id="table" hidden>
+<div id="row" translate="no" aria-hidden="true"></div>
+<div class="sides" aria-hidden="true"><span>ours</span><span>yours</span></div>
+<div class="score"><p><b id="ours">0</b> ours</p><p><b id="yours">0</b> yours</p></div>
+<div id="tape" translate="no" aria-hidden="true"></div>
+</section>
+
+<section id="verdict" hidden>
+<h2 id="outcome" tabindex="-1"></h2>
+<p id="habit"></p>
+<p>There's one rule. All nine digits lie in a row, and the digit you tap goes to the end of it. The first four are ours. So we always hold the four digits you've left alone the longest, and that's where people who try to be random go next.</p>
+<div id="crowd" role="img"></div>
+<p id="place" class="small"></p>
+<p id="net"></p>
+<p class="buttons"><button id="post" class="main">Post it</button><button id="copy">Copy it</button><button id="again">Again</button></p>
+<p id="note" class="small" aria-live="polite"></p>
+</section>
+
+<div id="rest">
+<h2>Do it at a table</h2>
+<ol>
+<li>Put nine cards in a row, ace to nine, where the other person can't see them. The first four are yours, the last five are theirs.</li>
+<li>Ask for a random digit from 1 to 9. If its card is among the first four, you score. If not, they do.</li>
+<li>Move that card to the end of the row and ask for the next one.</li>
+</ol>
+<p>After 20 digits you'll probably be ahead. We tried it on 835 people from a study, and 768 of them would have lost.</p>
+
+<h2>Which place in the row gets called</h2>
+<div id="cards" role="img" aria-label="How often each place in the row is called, front to end: 23.0, 19.9, 16.6, 13.3, 9.6, 6.2, 3.9, 2.9 and 4.5 percent. With random digits every place gets 11.1 percent."></div>
+<div class="axis" aria-hidden="true"><span>1st</span><span>2nd</span><span>3rd</span><span>4th</span><span>5th</span><span>6th</span><span>7th</span><span>8th</span><span>9th</span></div>
+<p>With pure chance every place in the row would get 11.1%. People come back to a digit when it has been away for a while, and rarely say the same one twice in a row.</p>
+
+<h2>How we got here</h2>
+<p>We had a small neural net that read 100 million digits of π and never beat chance. <a href="https://channelminusone.github.io/burnout/">It burnt out.</a> So we gave a new one something else to read: people. It learned from nine tenths of the 835 and guessed every digit of the rest. It got 24.5% right, where chance gets 11.1%.</p>
+<p>Then we tried the simplest rule we could think of. Always say the digit that has been away the longest, the card at the front. That alone gets 23.0%.</p>
+<p>The net has 64,266 numbers in it. The row has nine cards.</p>
+
+<h2>What this doesn't show</h2>
+<ul>
+<li>The 835 tapped their digits on a keypad, one every 1.5 seconds. We haven't tried the cards on digits said out loud.</li>
+<li>We picked four cards after looking at the data. So we split the 835 in two, chose again on one half and counted on the other: 375 of 418 lost. In a second study, with numbers from 1 to 10 and ten cards, it was 71 of 80.</li>
+<li>It stops working on people who know the rule. Say the same digit every time and you win.</li>
+</ul>
+
+<h2>Sources</h2>
+<p class="small">The digits: Angelike and Musch, <a href="https://osf.io/xwzup">A Comparative Evaluation of Measures to Assess Randomness in Human-Generated Sequences</a>, 2024, CC BY 4.0. That people drift towards numbers they haven't used for a while has been known since the 1990s at least; <a href="https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0324870">their later paper</a> has the history and a better model than ours. The second study: <a href="https://osf.io/nyxqg">osf.io/nyxqg</a>.</p>
+<p class="small">Nothing you tap leaves your browser. <a href="https://github.com/ChannelMinusOne/random">The code, the net and what we expected before each run</a>.</p>
+</div>
+</main>
+<script src="page.js?1" type="module"></script>
+</body>
+</html>
