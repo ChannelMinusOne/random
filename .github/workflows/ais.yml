@@ -4,6 +4,8 @@ on:
   workflow_dispatch:
     inputs:
       only: { description: "file names from models.json, with commas. Empty: all", default: "" }
+      ask: { description: "what to ask, instead of what models.json says", default: "" }
+      cpu: { description: "arm64 or x64", default: "arm64" }
 permissions:
   contents: read
 jobs:
@@ -24,19 +26,24 @@ jobs:
       matrix:
         m: ${{ fromJson(needs.list.outputs.models) }}
     name: ${{ matrix.m.name }}
-    runs-on: ubuntu-24.04-arm
+    runs-on: ${{ inputs.cpu == 'x64' && 'ubuntu-24.04' || 'ubuntu-24.04-arm' }}
     timeout-minutes: 170
     steps:
       - uses: actions/checkout@v5
-      - env: { URL: "${{ matrix.m.url }}", SUM: "${{ matrix.m.sum }}" }
+      - env:
+          URL: ${{ matrix.m.url }}
+          SUM: ${{ matrix.m.sum }}
+          CPU: ${{ inputs.cpu }}
+          LLAMA: ${{ inputs.cpu == 'x64' && '0aeb71e7a2227da4e52ce64b9af50a5eb7d232730f846cd3d586392cbd50e0ff' || '1c5379eb3ff660da4472248c08b17ea96bba4b433c4350ce69fe2aa017d7891b' }}
         run: |
           df -h / | tail -1; free -g | head -2
-          curl -sSfL --retry 5 -o llama.tar.gz https://github.com/ggml-org/llama.cpp/releases/download/b13718/llama-b13718-bin-ubuntu-arm64.tar.gz
-          echo "1c5379eb3ff660da4472248c08b17ea96bba4b433c4350ce69fe2aa017d7891b  llama.tar.gz" | sha256sum -c
+          curl -sSfL --retry 5 -o llama.tar.gz "https://github.com/ggml-org/llama.cpp/releases/download/b13718/llama-b13718-bin-ubuntu-$CPU.tar.gz"
+          echo "$LLAMA  llama.tar.gz" | sha256sum -c
           mkdir llama && tar xzf llama.tar.gz -C llama --strip-components=1
           curl -sSfL --retry 5 -o model.gguf "$URL"
           echo "$SUM  model.gguf" | sha256sum -c
-      - env: { FILE: "${{ matrix.m.file }}", SET: "${{ matrix.m.set }}", ASK: "${{ matrix.m.ask }}" }
+      # Big models: no second copy of the weights in memory, or the machine runs out of it.
+      - env: { LLAMA_ARG_CACHE_RAM: "0", LLAMA_ARG_REPACK: "${{ matrix.m.gb < 9 }}", FILE: "${{ matrix.m.file }}", SET: "${{ matrix.m.set }}", ASK: "${{ inputs.ask || matrix.m.ask }}" }
         run: |
           S=$(find llama -name llama-server | head -1)
           LD_LIBRARY_PATH=$(dirname "$S") "$S" -m model.gguf --jinja -np 4 -c 16384 -t 4 --port 8080 > server.log 2>&1 &

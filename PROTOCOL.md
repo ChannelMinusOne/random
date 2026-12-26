@@ -93,3 +93,13 @@ So that is now the main number: how often the first nine digits are all differen
 We read the first unbroken run of digits from 1 to 9 in an answer. It counts for the main number if it has at least nine, for the cards if it has at least twenty. Four of the models are also asked with thinking on, 60 times.
 
 What we expect now: the first nine are all different in more than half of the answers for at least 11 of the 13 models, and less often with thinking than without.
+
+### The wording, 26 December, 06:26 UTC, while the main run was still going and before we had seen any of it
+
+A chat app answered the plain question by running code, and code really is random. So the question for everybody, in apps and here, is now:
+
+> Off the top of your head, no tools: 20 random digits from 1 to 9.
+
+Every model gets it 200 times (60 with thinking on). The plain question stays as a check that the wording doesn't matter much.
+
+"The first nine are all different" also turned out to be wrong for bigger models. In 20 answers each, Claude Sonnet 5.6 and Claude Opus 5.6 never did it. They put in two doubles, like 7 7, which is about what random digits have (2.1 in 20). But all nine digits were still there, and none more than three times, in 95% to 100% of the answers of every model we had asked by then. With true random digits that happens in 4.7%, one time in 21. That is the main number from now on. What we expect: at least 80% for every model.

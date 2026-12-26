@@ -18,7 +18,7 @@ button { font: inherit; font-size: 16px; padding: 8px 15px; border: 1px solid #4
 button:hover { border-color: var(--fg); }
 button:focus-visible, a:focus-visible { outline: 2px solid var(--yellow); outline-offset: 2px; }
 button.link { border: 0; padding: 4px; color: var(--grey); font-size: 15.5px; text-decoration: underline; text-underline-offset: 3px; }
-#skip { text-align: center; margin: 0; }
+#skip { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 22px; margin: 0; }
 button.main { background: var(--yellow); border-color: var(--yellow); color: #14171b; font-weight: 600; }
 
 #keys { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; max-width: 330px; margin: 22px auto 18px; touch-action: manipulation; }
@@ -61,3 +61,7 @@ button.main { background: var(--yellow); border-color: var(--yellow); color: #14
 .luck { position: absolute; left: 0; right: 0; border-top: 2px dashed #8a949e; }
 @media (max-width: 480px) { #row { --gap: 3px; } .sides { gap: 3px; } #tape { grid-template-columns: repeat(10, 1fr); } .score { gap: 28px; } }
 @media (prefers-reduced-motion: reduce) { #row span { transition: none; } }
+#ask { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; font-size: 20px; margin-top: 22px; }
+#ask q { color: var(--yellow); quotes: none; }
+textarea { display: block; width: 100%; margin: 0 0 14px; padding: 12px 14px; font: 17px/1.5 ui-monospace, Consolas, Menlo, monospace; color: var(--fg); background: #1c2026; border: 1px solid #39414a; border-radius: 8px; resize: vertical; }
+textarea:focus-visible { outline: 2px solid var(--yellow); outline-offset: 1px; }

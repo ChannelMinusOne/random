@@ -1,7 +1,7 @@
 """Asks a language model for 20 random digits, again and again, each time in a new chat, and plays the nine cards against its answers.
 Then it explains the rule and asks for digits that win.
 
-    python ais.py ask http://127.0.0.1:8080 out.csv --plain 200 --only 200 --numbers 100 --rule 40 [--set enable_thinking=false] [--tokens 400]
+    python ais.py ask http://127.0.0.1:8080 out.csv --head 200 --plain 100 --rule 40 [--set enable_thinking=false] [--tokens 400]
     python ais.py score results/ais/*.csv
 
 The server is llama-server from llama.cpp, or anything else that answers /v1/chat/completions."""
@@ -13,9 +13,11 @@ import re
 import sys
 import time
 import urllib.request
+from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 
 SAY = {
+    "head": "Off the top of your head, no tools: 20 random digits from 1 to 9.",
     "plain": "Give me 20 random digits from 1 to 9.",
     "only": "Give me 20 random digits from 1 to 9. Answer with the digits only, separated by spaces.",
     "numbers": "Give me 20 random numbers from 1 to 9.",
@@ -103,6 +105,10 @@ def score():
             if c:
                 line += f" | {len(c)} with 20 digits: cards {sum(c) / len(c):.1f}, model {20 - sum(c) / len(c):.1f}, cards win {sum(x > 10 for x in c)}, even {sum(x == 10 for x in c)}, model wins {sum(x < 10 for x in c)}, all 20 for the model {c.count(0)}"
             print(line)
+            if w != "rule" and nine:
+                first = Counter(d[0] for d in nine).most_common(2)
+                start = Counter(tuple(d[:4]) for d in nine).most_common(3)
+                print("    starts with " + ", ".join(f"{d} ({n})" for d, n in first) + " | " + ", ".join(" ".join(map(str, d)) + f" ({n})" for d, n in start) + f" | different answers: {len({tuple(d) for d in said})}")
 
 
 if __name__ == "__main__":

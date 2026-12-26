@@ -12,7 +12,7 @@
 <meta property="og:url" content="https://channelminusone.github.io/random/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?1">
+<link rel="stylesheet" href="style.css?2">
 </head>
 <body>
 <main>
@@ -24,20 +24,28 @@
 <p>Tap 20 digits, as randomly as you can. Before each one we take four of the nine digits for ourselves and leave you the other five. Whoever has the digit you tap gets the point.</p>
 <div id="keys" translate="no"></div>
 <div id="dots" role="img" aria-label="0 of 20"></div>
-<p class="small" id="skip"><button class="link">Just tell me how it works</button></p>
+<p class="small" id="skip"><button class="link" id="how">Just tell me how it works</button><button class="link" id="ai">Let an AI play instead</button></p>
+</section>
+
+<section id="machine" hidden>
+<p>Ask any AI for 20 random digits and paste what it says. It shouldn't use a tool, a computer can roll real dice. Before each digit we take four of the nine for ourselves and leave it the other five. Whoever has the digit it says gets the point.</p>
+<p id="ask"><q id="question">Off the top of your head, no tools: 20 random digits from 1 to 9.</q> <button id="take">Copy</button></p>
+<textarea id="pasted" rows="4" placeholder="Paste its answer here" aria-label="The answer of the AI" spellcheck="false"></textarea>
+<p class="buttons"><button id="go" class="main">Play</button><button id="myself">I'll do it myself</button></p>
+<p id="trouble" class="small" aria-live="polite"></p>
 </section>
 
 <section id="table" hidden>
 <div id="row" translate="no" aria-hidden="true"></div>
-<div class="sides" aria-hidden="true"><span>ours</span><span>yours</span></div>
-<div class="score"><p><b id="ours">0</b> ours</p><p><b id="yours">0</b> yours</p></div>
+<div class="sides" aria-hidden="true"><span>ours</span><span class="whose">yours</span></div>
+<div class="score"><p><b id="ours">0</b> ours</p><p><b id="yours">0</b> <span class="whose">yours</span></p></div>
 <div id="tape" translate="no" aria-hidden="true"></div>
 </section>
 
 <section id="verdict" hidden>
 <h2 id="outcome" tabindex="-1"></h2>
 <p id="habit"></p>
-<p>There's one rule. All nine digits lie in a row, and the digit you tap goes to the end of it. The first four are ours. So we always hold the four digits you've left alone the longest, and that's where people who try to be random go next.</p>
+<p id="rule"></p>
 <div id="crowd" role="img"></div>
 <p id="place" class="small"></p>
 <p id="net"></p>
@@ -76,6 +84,6 @@
 <p class="small">Nothing you tap leaves your browser. <a href="https://github.com/ChannelMinusOne/random">The code, the net and what we expected before each run</a>.</p>
 </div>
 </main>
-<script src="page.js?1" type="module"></script>
+<script src="page.js?3" type="module"></script>
 </body>
 </html>
