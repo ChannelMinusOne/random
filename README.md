@@ -34,12 +34,18 @@ For each of ten groups of people a new net learned from the other nine and then 
 | always the front card | 23.0% (22.5 to 23.5) |
 | a table of which digit follows which | 15.1% |
 | the last digit plus one | 12.0% |
+| the net, trained and tested on true random digits | 11.2% |
 | chance | 11.1% |
-<!-- control and how far back -->
 
 It beats chance on 825 of the 835. The easiest person gave away 184 of 200 digits, the hardest one. It doesn't get better as it goes on with someone.
 
-The net has 64,266 numbers in it. The row has nine cards.
+With the same bet as the cards, four digits of its choice against five over the first 20, the net beats 778 of the 835 people. The cards beat 768. The net has 64,266 numbers in it, the row has nine cards.
+
+| the net looks back | 1 digit | 2 | 4 | 8 | 16 | 24 |
+|---|---:|---:|---:|---:|---:|---:|
+| right | 14.7% | 19.3% | 23.7% | 25.8% | 24.7% | 24.5% |
+
+Eight digits are enough. We had written down 24 as the main measure, so that is the one we quote.
 
 We had expected 19% for the net and 16% for the front card. [Everything we wrote down before the runs](PROTOCOL.md).
 
@@ -57,7 +63,7 @@ python people.py data.csv --page 6 net.bin
 
 `data.csv` and `true_random_sequences.csv` are at [osf.io/xwzup](https://osf.io/xwzup), `rng_sequences.csv` at [osf.io/nyxqg](https://osf.io/nyxqg). Only numpy is needed. [`fast/step.c`](fast/step.c) does the same sums faster once it is compiled.
 
-- [results](results): the numbers behind the tables
+- [results](results): the numbers behind the tables. The nets ran on GitHub's machines, [where the logs are](https://github.com/ChannelMinusOne/random/actions/runs/51891035634). Our first run, on our own machine, got 40,942 of the 167,000 digits right, this one 40,929. The sums are rounded a little differently there.
 - `net.bin`: the net on the page. It learned from all 835, in six passes, the median of the ten nets above rounded up. `net.js` runs it.
 
 ## What this doesn't show
