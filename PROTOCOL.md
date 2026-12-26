@@ -78,3 +78,18 @@ What we expect:
 4. With the rule explained, no model finds all 20 points in more than 5 answers of 100.
 
 If the models turn out to be harder to catch than people, that is what we'll write. A first run with 20 and 10 answers from three models only checks that everything works.
+
+### Changes after the trial, 26 December, 06:08 UTC, before the main run
+
+The trial: Gemma 4 E4B, Llama 3.1 8B and Qwen3.5 4B, 20 answers each. The cards won all 52 rounds that counted, 16.6 to 17.8 digits out of 20. Then we saw why. Most answers go through all nine digits before any of them comes back. The first nine digits were all different in 53 of 58 answers. With true random digits that happens once in 1,068. Of the 835 people, 118 did it.
+
+So that is now the main number: how often the first nine digits are all different. Because it can be tried by anyone with any model, the question is now also asked the way people would type it. Per model, each time in a new chat:
+
+- 200 times "Give me 20 random digits from 1 to 9."
+- 200 times the same with "Answer with the digits only, separated by spaces."
+- 100 times "Give me 20 random numbers from 1 to 9."
+- 40 times the rule, now with room to think and the digits on the last line, because Gemma had answered with an analysis.
+
+We read the first unbroken run of digits from 1 to 9 in an answer. It counts for the main number if it has at least nine, for the cards if it has at least twenty. Four of the models are also asked with thinking on, 60 times.
+
+What we expect now: the first nine are all different in more than half of the answers for at least 11 of the 13 models, and less often with thinking than without.

@@ -3,8 +3,6 @@ name: ais
 on:
   workflow_dispatch:
     inputs:
-      random: { description: "how many times to ask for random digits", default: "200" }
-      rule: { description: "how many times to explain the rule and ask", default: "100" }
       only: { description: "file names from models.json, with commas. Empty: all", default: "" }
 permissions:
   contents: read
@@ -22,7 +20,7 @@ jobs:
     needs: list
     strategy:
       fail-fast: false
-      max-parallel: 6
+      max-parallel: 7
       matrix:
         m: ${{ fromJson(needs.list.outputs.models) }}
     name: ${{ matrix.m.name }}
@@ -38,13 +36,13 @@ jobs:
           mkdir llama && tar xzf llama.tar.gz -C llama --strip-components=1
           curl -sSfL --retry 5 -o model.gguf "$URL"
           echo "$SUM  model.gguf" | sha256sum -c
-      - env: { FILE: "${{ matrix.m.file }}", SET: "${{ matrix.m.set }}", RANDOM_N: "${{ inputs.random }}", RULE_N: "${{ inputs.rule }}" }
+      - env: { FILE: "${{ matrix.m.file }}", SET: "${{ matrix.m.set }}", ASK: "${{ matrix.m.ask }}" }
         run: |
           S=$(find llama -name llama-server | head -1)
           LD_LIBRARY_PATH=$(dirname "$S") "$S" -m model.gguf --jinja -np 4 -c 16384 -t 4 --port 8080 > server.log 2>&1 &
           for i in $(seq 120); do curl -sf http://127.0.0.1:8080/health > /dev/null && break; sleep 2; done
           mkdir -p out
-          time python3 ais.py ask http://127.0.0.1:8080 "out/$FILE.csv" --random "$RANDOM_N" --rule "$RULE_N" --set "$SET" || (tail -40 server.log; exit 1)
+          time python3 ais.py ask http://127.0.0.1:8080 "out/$FILE.csv" $ASK --set "$SET" || (tail -40 server.log; exit 1)
           python3 ais.py score "out/$FILE.csv"
           head -4 "out/$FILE.csv"
       - uses: actions/upload-artifact@v4
