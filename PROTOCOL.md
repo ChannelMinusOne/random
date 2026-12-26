@@ -104,7 +104,7 @@ Every model gets it 200 times (60 with thinking on). The plain question stays as
 
 "The first nine are all different" also turned out to be wrong for bigger models. In 20 answers each, Claude Sonnet 5.6 and Claude Opus 5.6 never did it. They put in two doubles, like 7 7, which is about what random digits have (2.1 in 20). But all nine digits were still there, and none more than three times, in 95% to 100% of the answers of every model we had asked by then. With true random digits that happens in 4.7%, one time in 21. That is the main number from now on. What we expect: at least 80% for every model.
 
-### The rule run, 26 December, 10:30 UTC, before we ran it
+### The rule run, 26 December, 10:23 UTC, before we ran it
 
 The main run is done: 16 models, 3,034 answers with 20 digits, and the cards won 3,033 of those rounds. Nobody had told the models about the cards.
 
