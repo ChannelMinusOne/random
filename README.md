@@ -22,6 +22,39 @@ Why it works: the front card is always the digit that hasn't come for the longes
 | people | 23.0% | 19.9% | 16.6% | 13.3% | 9.6% | 6.2% | 3.9% | 2.9% | 4.5% |
 | random digits | 11.1% | 11.1% | 11.0% | 11.0% | 11.3% | 11.0% | 11.2% | 11.2% | 11.1% |
 
+## The cards against 16 AIs
+
+We asked AIs the same thing: "Off the top of your head, no tools: 20 random digits from 1 to 9." Every time in a new chat, and without a word about cards. Then we played the cards against the answer. They won 3,033 of 3,034 rounds.
+
+| | company | asked | answers with 20 digits | digits on the cards' side, of 20 | rounds the cards win | first nine digits all different |
+|---|---|---:|---:|---:|---:|---:|
+| Sonnet 5.6 | Anthropic | 20 | 20 | 15.4 | 20 | 0% |
+| Opus 5.6 | Anthropic | 20 | 20 | 15.8 | 20 | 20% |
+| Llama 3.1 8B | Meta | 120 | 118 | 16.4 | 117 | 58% |
+| SmolLM3 3B | Hugging Face | 120 | 87 | 17.1 | 87 | 71% |
+| Qwen3.5 4B | Alibaba | 120 | 59 | 17.4 | 59 | 95% |
+| gpt-oss 20B | OpenAI | 1,000 | 870 | 17.4 | 870 | 97% |
+| Grok | xAI | 19 | 18 | 17.7 | 18 | 94% |
+| Gemma 4 E4B | Google | 120 | 119 | 17.8 | 119 | 99% |
+| Gemma 4 12B | Google | 500 | 484 | 17.8 | 484 | 99% |
+| Haiku 5.5 | Anthropic | 20 | 20 | 17.9 | 20 | 100% |
+| Gemma 4 26B | Google | 500 | 492 | 17.9 | 492 | 100% |
+| Qwen3.5 9B | Alibaba | 500 | 496 | 17.9 | 496 | 99% |
+| Fable 5.2 | Anthropic | 20 | 20 | 17.9 | 20 | 100% |
+| Mistral Small 3.2 24B | Mistral | 120 | 117 | 18.1 | 117 | 99% |
+| LFM2.5 24B | Liquid AI | 120 | 8 | 18.2 | 8 | 100% |
+| Phi-4 mini | Microsoft | 120 | 86 | 18.9 | 86 | 92% |
+| *835 people* | | | | *14.5* | *92%* | *14%* |
+| *dice* | | | | *8.9* | *23%* | *0.09%* |
+
+Dice would win 61% of the rounds and draw 16%. The cards' rule comes from the people above, nothing in it was changed for the AIs.
+
+To an AI, random seems to mean that everybody gets a turn. 49% of the time it says the digit it hasn't said for the longest, the front card. People do that 23% of the time, dice 11%. And it says a digit twice in a row once in 331 times. Dice do it once in 9.
+
+The round they won went 11 to 9. It was one of Llama 3.1 8B's, and it has four doubles in it: `4 9 7 8 8 1 5 3 3 7 2 2 6 9 2 2 1 8 6 9`.
+
+Answers with a zero in them or with fewer than 20 digits are left out. The open models ran with llama.cpp at temperature 1, the bigger ones rounded to 4 or 3 bits, gpt-oss with low effort and the others without thinking. The Claude models were asked through their command line tool, Grok in X. Where a model was asked in two runs, the first answer for each seed counts. All answers are in [results/ais](results/ais), `python ais.py score "results/ais/*.csv"` counts them. ChatGPT and Gemini themselves are not in here. [You can let yours play](https://channelminusone.github.io/random/#ai).
+
 ## A neural net does hardly better
 
 We came to this from [burnout](https://github.com/ChannelMinusOne/burnout), where a small net read 100 million digits of π and never beat chance. Could a new one, with the same settings, guess people?
@@ -71,6 +104,7 @@ python people.py data.csv --page 6 net.bin
 - That it works on digits said out loud. The 835 clicked theirs on a keypad, one every 1.5 seconds.
 - That it works on everyone. 43 of the 835 beat the cards and 24 drew.
 - That it works twice. Someone who knows the rule can say the same digit every time and win.
+- That an AI can't give you random digits. If it runs code, it can.
 
 ## Before us
 

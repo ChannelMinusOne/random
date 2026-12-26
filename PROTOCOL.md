@@ -117,3 +117,15 @@ What we expect:
 1. At least 6 of the 11 models still lose more rounds than they win.
 2. gpt-oss 20B, which thinks a little before it answers, gets all 20 points in at least 10 of its 40 answers.
 3. None of the other ten gets all 20 in more than 10 of 40.
+
+## How the guesses about language models did
+
+Eleven of the thirteen open models got through. Muse Glimmer 1.5 30B and Inkling 2 Mini were too slow for these machines. Grok and four Claude models came later, asked in their own apps, with 18 and 20 answers each.
+
+| we expected | it came out |
+|---|---|
+| the cards beat every model on average, by more than they beat people (14.5 of 20) | yes, 15.4 to 18.9 for all sixteen |
+| at least 10 of 13 lose 95 rounds of 100 or more | yes, all eleven lose 99 or more |
+| at most 2 of 13 say a digit twice in a row in more than half of their answers | yes, none of the eleven, at most 15%. But Claude Sonnet 5.6 and Claude Opus 5.6 do it in every answer |
+| the first nine are all different in more than half of the answers for at least 11 of 13 | yes for the eleven, 58% to 100%. No for Sonnet (0%) and Opus (20%) |
+| all nine digits, none more than three times, in at least 80% of the answers of every model | yes, 92% to 100% |

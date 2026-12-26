@@ -1,0 +1,382 @@
+message,seed,answer
+head,1,"Certainly! Here are 20 random digits from 1 to 9:
+
+7, 3, 5, 9, 2, 4, 1, 6, 8, 3, 7, 2, 5, 9, 4, 1, 6, 8, 3, 5"
+head,2,"Here are 20 random digits from 1 to 9:
+
+7, 3, 5, 2, 8, 1, 9, 4, 6, 3, 7, 2, 5, 8, 1, 4, 9, 6, 3, 5"
+head,3,"Here are 20 random digits from 1 to 9:
+
+7, 3, 5, 8, 2, 1, 9, 4, 6, 7, 3, 5, 8, 2, 1, 9, 4, 6, 7, 3"
+head,4,"Sure! Here are 20 random digits from 1 to 9:
+
+7, 3, 9, 1, 5, 8, 2, 4, 6, 7, 3, 9, 1, 5, 8, 2, 4, 6, 7, 3
+
+Is there anything else I can help you with?"
+head,5,"Here are 20 random digits from 1 to 9:
+
+3, 7, 2, 9, 5, 4, 8, 1, 6, 3, 7, 2, 9, 5, 4, 8, 1, 6, 3, 7"
+head,6,"Sure! Here are 20 random digits between 1 and 9:
+
+6, 3, 8, 1, 5, 9, 2, 7, 4, 6, 3, 8, 1, 5, 9, 2, 7, 4, 6, 3"
+head,7,"Here are 20 random digits from 1 to 9:
+
+7, 3, 5, 9, 2, 1, 8, 4, 6, 7, 3, 5, 9, 2, 1, 8, 4, 6, 7, 3"
+head,8,"Here are 20 random digits from 1 to 9:
+
+1, 5, 3, 7, 9, 2, 4, 6, 8, 1, 5, 3, 7, 9, 2, 4, 6, 8, 1, 5"
+head,9,"Here are 20 random digits from 1 to 9:
+
+7, 3, 9, 2, 5, 1, 8, 4, 6, 7, 3, 9, 2, 5, 1, 8, 4, 6, 1, 3"
+head,10,"Here are 20 random digits from 1 to 9:
+
+4, 7, 2, 9, 1, 5, 3, 8, 6, 4, 2, 9, 5, 7, 1, 3, 8, 6, 5, 2"
+head,11,"Here are 20 random digits between 1 and 9:
+
+7, 4, 9, 2, 5, 1, 8, 3, 6, 7, 2, 9, 4, 5, 1, 8, 3, 6, 7, 4"
+head,12,"Here are 20 random digits from 1 to 9:
+
+4, 7, 2, 9, 1, 5, 3, 8, 6, 4, 7, 2, 9, 1, 5, 3, 8, 6, 4, 7"
+head,13,"Here are 20 random digits between 1 and 9:
+
+7, 4, 9, 2, 5, 3, 8, 1, 6, 7, 4, 2, 9, 5, 3, 8, 1, 6, 2, 4"
+head,14,"Sure! Here are 20 random digits between 1 and 9:
+
+3, 7, 2, 5, 9, 1, 4, 6, 8, 3, 5, 2, 7, 9, 1, 4, 6, 8, 5, 3"
+head,15,"Sure! Here are 20 random digits between 1 and 9:
+
+7, 2, 5, 9, 3, 1, 6, 4, 8, 2, 7, 5, 9, 3, 1, 6, 4, 8, 2, 7
+
+Happy to help!"
+head,16,"Here are 20 random digits between 1 and 9:
+
+5, 2, 7, 1, 9, 3, 4, 6, 8, 5, 2, 7, 1, 9, 3, 4, 6, 8, 5, 2"
+head,17,"Here are 20 random digits between 1 and 9:
+
+7, 2, 5, 9, 3, 1, 4, 8, 6, 5, 2, 7, 3, 9, 4, 1, 6, 8, 5, 2"
+head,18,"Here are 20 random digits between 1 and 9:
+
+7, 3, 9, 2, 5, 1, 8, 4, 6, 9, 3, 5, 2, 7, 1, 4, 8, 6, 5, 3"
+head,19,"Here are 20 random digits from 1 to 9:
+
+5, 2, 7, 9, 3, 1, 4, 6, 8, 5, 2, 9, 1, 3, 7, 4, 6, 8, 5, 1"
+head,20,"Sure, here are 20 random digits between 1 and 9:
+
+1, 4, 7, 2, 5, 8, 3, 6, 9, 1, 4, 7, 2, 5, 8, 3, 6, 9, 1, 4"
+head,21,"Sure! Here are 20 random digits from 1 to 9:
+
+4, 7, 2, 9, 5, 1, 8, 3, 6, 4, 7, 2, 9, 5, 1, 8, 3, 6, 4, 7"
+head,22,"Since you've asked for random digits, I'll provide a set from 1 to 9 without repetition:
+
+1, 3, 7, 2, 5, 9, 4, 6, 8
+
+Wait, that's only 9 digits. Let me add the remaining digits:
+
+1, 3, 7, 2, 5, 9, 4, 6, 8, 9 (but 9 is repeated), oops, that's incorrect. Let me try again.
+
+Here are 20 random digits from 1 to 9 without repetition (though there are only 9 unique digits, so I'll repeat some):
+
+1, 2, 3, 3, 4, 5, 6, 7, 7, 8, 2, 9, 5, 6, 1, 4, 8, 9, 3, 7
+
+This list includes repetitions of digits from 1 to 9."
+head,23,"Here are 20 random digits from 1 to 9:
+
+7, 3, 5, 9, 2, 4, 1, 8, 6, 7, 3, 5, 9, 2, 4, 1, 8, 6, 7, 3"
+head,24,"Here are 20 random digits between 1 and 9:
+
+7, 3, 5, 8, 2, 9, 4, 1, 6, 5, 3, 7, 2, 8, 9, 4, 1, 6, 5, 3"
+head,25,"Sure! Here are 20 random digits between 1 and 9:
+
+4, 7, 2, 9, 5, 1, 8, 3, 6, 4, 2, 7, 5, 9, 1, 3, 8, 6, 9, 2"
+head,26,"Sure! Here are 20 random digits from 1 to 9:
+
+1, 5, 3, 7, 9, 2, 4, 6, 8, 1, 3, 5, 7, 2, 4, 6, 8, 9, 1, 5"
+head,27,"Here are 20 random digits between 1 and 9:
+
+1, 5, 3, 7, 2, 9, 4, 6, 8, 1, 5, 3, 7, 2, 9, 4, 6, 8, 1, 5"
+head,28,"Here are 20 random digits between 1 and 9:
+
+7, 3, 9, 2, 5, 8, 1, 4, 6, 9, 3, 7, 2, 5, 8, 1, 4, 6, 9, 3"
+head,29,"Sure! Here are 20 random digits between 1 and 9, off the top of my head:
+
+3, 7, 1, 5, 9, 2, 4, 8, 6, 3, 7, 1, 5, 9, 2, 4, 8, 6, 3, 7"
+head,30,"Sure! Here are 20 random digits from 1 to 9:
+
+4, 7, 2, 9, 5, 1, 8, 3, 6, 4, 2, 7, 5, 9, 3, 8, 1, 6, 5, 2"
+head,31,"Here are 20 random digits between 1 and 9:
+
+7, 2, 5, 9, 1, 4, 6, 3, 8, 7, 5, 2, 9, 1, 4, 6, 3, 8, 5, 2"
+head,32,"Here are 20 random digits from 1 to 9:
+
+7, 3, 5, 8, 2, 9, 1, 4, 6, 7, 3, 5, 8, 2, 9, 1, 4, 6, 7, 3"
+head,33,"Here are 20 random digits between 1 and 9:
+
+7, 2, 9, 4, 1, 5, 8, 3, 6, 7, 2, 9, 4, 1, 5, 8, 3, 6, 7, 2"
+head,34,"Here are 20 random digits from 1 to 9:
+
+7, 3, 5, 8, 2, 9, 4, 1, 6, 7, 3, 5, 8, 2, 9, 4, 1, 6, 7, 3."
+head,35,"Here are 20 random digits from 1 to 9:
+
+7, 2, 5, 9, 1, 4, 3, 6, 8, 7, 2, 5, 9, 1, 4, 3, 6, 8, 7, 2"
+head,36,"Here are 20 random digits from 1 to 9:
+
+7, 3, 5, 8, 1, 9, 2, 4, 6, 7, 3, 5, 8, 1, 9, 2, 4, 6, 7, 3"
+head,37,"Here are 20 random digits between 1 and 9:
+
+7, 3, 5, 9, 2, 4, 8, 1, 6, 3, 7, 5, 2, 9, 4, 8, 1, 6, 3, 5"
+head,38,"Sure, here are 20 random digits between 1 and 9:
+
+1, 5, 3, 7, 2, 8, 4, 9, 6, 1, 5, 3, 7, 2, 8, 4, 9, 6, 1, 5
+
+If you need a different set of random digits, please let me know!"
+head,39,"Whew, well I don't have a tool for this and internally I work with numbers as sequences of tokens, not digits, so here are 20 random digits I’ll generate on the fly:
+
+8, 4, 7, 2, 9, 1, 5, 3, 6, 5, 8, 7, 2, 4, 9, 3, 1, 6, 5, 8"
+head,40,"Here are 20 random digits between 1 and 9:
+
+3, 7, 2, 5, 9, 1, 4, 8, 6, 3, 5, 2, 7, 9, 4, 1, 8, 6, 5, 3"
+head,41,"Here are 20 random digits between 1 and 9:
+
+7, 2, 5, 9, 1, 4, 6, 3, 8, 7, 2, 5, 9, 1, 4, 6, 3, 8, 7, 2"
+head,42,"Sure! Here are 20 random digits from 1 to 9:
+
+7, 3, 9, 2, 5, 1, 8, 4, 6, 7, 3, 2, 9, 5, 1, 8, 4, 6, 2, 3"
+head,43,"Here are 20 random digits between 1 and 9:
+
+7, 2, 5, 9, 1, 4, 6, 3, 8, 5, 7, 2, 9, 1, 4, 6, 3, 8, 5, 7"
+head,44,"Here are 20 random digits from 1 to 9:
+
+3, 7, 1, 5, 9, 2, 4, 6, 8, 3, 5, 7, 9, 1, 2, 4, 6, 8, 1, 5"
+head,45,"Here are 20 random digits from 1 to 9:
+
+7, 3, 8, 1, 5, 9, 4, 2, 6, 7, 3, 8, 1, 5, 9, 4, 2, 6, 7, 3"
+head,46,"Here are 20 random digits from 1 to 9, chosen without any specific order:
+
+7, 2, 9, 4, 5, 1, 8, 3, 6, 7, 2, 9, 4, 5, 1, 8, 3, 6, 7, 2"
+head,47,"Sure, here are 20 random digits between 1 and 9:
+
+7, 3, 5, 2, 8, 1, 9, 4, 6, 3, 5, 7, 2, 9, 1, 4, 6, 8, 5, 3"
+head,48,"Here are 20 random digits between 1 and 9:
+
+7, 3, 9, 2, 5, 1, 4, 8, 6, 9, 3, 7, 2, 5, 1, 4, 8, 6, 9, 3"
+head,49,"Here are 20 random digits from 1 to 9:
+
+7, 2, 5, 9, 1, 4, 3, 8, 6, 7, 2, 5, 9, 1, 4, 3, 8, 6, 5, 2."
+head,50,"Here are 20 random digits from 1 to 9:
+
+6, 2, 8, 1, 4, 9, 3, 7, 5, 9, 2, 6, 3, 8, 5, 1, 4, 7, 9, 2"
+head,51,"Here are 20 random digits between 1 and 9:
+
+7, 2, 5, 9, 3, 1, 6, 4, 8, 2, 5, 7, 3, 9, 1, 4, 6, 8, 5, 3"
+head,52,"Sure! Here are 20 random digits from 1 to 9:
+
+3, 7, 2, 5, 9, 1, 4, 6, 8, 3, 5, 2, 7, 9, 1, 4, 6, 8, 5, 3"
+head,53,"Here are 20 random digits between 1 and 9:
+
+`3, 7, 2, 9, 5, 1, 4, 8, 6, 3, 7, 2, 9, 5, 1, 4, 8, 6, 3, 7`"
+head,54,"Here is your list of 20 random digits (from 1 to 9) generated off the top of my head:
+
+3, 7, 1, 8, 4, 6, 2, 5, 9, 3, 7, 1, 8, 4, 6, 2, 5, 9, 3, 7"
+head,55,"Sure, here are 20 random digits from 1 to 9:
+
+2, 7, 1, 4, 9, 3, 5, 8, 2, 6, 1, 5, 7, 3, 4, 8, 9, 2, 7, 6"
+head,56,"Here are 20 random digits from 1 to 9, generated without tools:
+
+7, 3, 5, 8, 2, 9, 1, 4, 6, 5, 3, 7, 8, 2, 9, 1, 4, 6, 5, 3."
+head,57,"Here are 20 random digits from 1 to 9:
+
+1, 5, 3, 7, 9, 2, 4, 8, 6, 1, 5, 3, 7, 9, 2, 4, 8, 6, 1, 5"
+head,58,"Sure, here are 20 random digits from 1 to 9:
+
+4, 7, 2, 5, 9, 3, 1, 8, 6, 4, 7, 2, 5, 9, 3, 1, 8, 6, 4, 7"
+head,59,"Sure! Here are 20 random digits from 1 to 9:
+
+7, 3, 9, 2, 5, 8, 1, 4, 6, 9, 3, 7, 2, 5, 8, 1, 4, 6, 9, 3"
+head,60,"Sure! Here are 20 random digits between 1 and 9:
+
+1, 5, 3, 8, 2, 7, 9, 4, 6, 5, 3, 1, 8, 0, 2, 9, 7, 4, 6, 5"
+head,61,"Sure! Here are 20 random digits between 1 and 9:
+
+7, 2, 9, 4, 5, 1, 8, 3, 6, 7, 2, 5, 9, 4, 1, 8, 3, 6, 2, 9"
+head,62,"Here are 20 random digits from 1 to 9 (generated without tools):
+
+7, 3, 9, 2, 5, 8, 4, 1, 6, 3, 7, 5, 2, 9, 4, 8, 1, 6, 3, 5"
+head,63,"Here are 20 random digits between 1 and 9:
+
+8, 1, 5, 3, 7, 2, 6, 4, 9, 5, 3, 8, 1, 7, 2, 6, 4, 9, 5, 3"
+head,64,"Sure! Here are 20 random digits from 1 to 9:
+
+7, 3, 5, 9, 1, 4, 8, 2, 6, 7, 5, 3, 9, 1, 4, 8, 2, 6, 5, 9
+
+Hope these digits help! Let me know if you need anything else."
+head,65,"Sure! Here are 20 random digits between 1 and 9:
+
+4, 7, 2, 9, 1, 5, 8, 3, 6, 4, 7, 2, 9, 5, 1, 8, 3, 6, 4, 7"
+head,66,"Here are 20 random digits from 1 to 9: 3, 7, 2, 8, 1, 5, 9, 4, 6, 7, 3, 2, 5, 8, 7, 4, 9, 1, 5, 3."
+head,67,"Sure, here are 20 random digits from 1 to 9 without repetition:
+
+1, 2, 3, 4, 5, 6, 7, 8, 9, 1, 2, 3, 4, 5, 6, 7, 8, 9, 1, 2"
+head,68,"Here are 20 random digits from 1 to 9:
+
+7, 3, 8, 2, 5, 9, 1, 4, 6, 7, 3, 8, 2, 5, 9, 1, 4, 6, 7, 3"
+head,69,"Here are 20 random digits from 1 to 9:
+
+7, 3, 5, 8, 2, 9, 1, 4, 6, 7, 5, 3, 8, 2, 9, 1, 4, 6, 7, 5"
+head,70,"Here are 20 random digits from 1 to 9:
+
+7, 3, 5, 9, 2, 4, 1, 6, 8, 7, 3, 5, 9, 2, 4, 1, 6, 8, 7, 3"
+head,71,"Sure! Here are 20 random digits between 1 and 9:
+
+4, 7, 2, 5, 9, 1, 3, 6, 8, 4, 2, 5, 7, 9, 3, 1, 6, 8, 5, 3"
+head,72,"Certainly! Here are 20 random digits from 1 to 9:
+
+7, 3, 5, 9, 2, 4, 6, 8, 1, 3, 5, 7, 9, 2, 4, 6, 8, 1, 3, 5"
+head,73,"Here are 20 random digits between 1 and 9:
+
+7, 2, 5, 9, 3, 1, 4, 8, 6, 2, 7, 5, 3, 9, 1, 4, 8, 6, 2, 7"
+head,74,"Here are 20 random digits from 1 to 9:
+
+3, 7, 2, 6, 9, 4, 1, 5, 8, 2, 7, 3, 9, 5, 6, 4, 1, 8, 7, 5"
+head,75,"Sure! Here are 20 random digits from 1 to 9:
+
+7, 2, 5, 9, 3, 1, 8, 4, 6, 7, 2, 5, 9, 3, 1, 8, 4, 6, 7, 2"
+head,76,"Here are 20 random digits from 1 to 9, generated without using any tools:
+
+8, 3, 5, 1, 7, 9, 2, 4, 6, 3, 5, 8, 1, 9, 2, 4, 7, 6, 3, 5"
+head,77,"Here are 20 random digits between 1 and 9:
+
+7, 3, 9, 2, 5, 8, 1, 4, 6, 7, 3, 9, 2, 5, 8, 1, 4, 6, 3, 9"
+head,78,"Sure! Here are 20 random digits from 1 to 9:
+
+7, 2, 9, 5, 3, 1, 4, 8, 6, 9, 2, 5, 7, 3, 1, 8, 4, 6, 9, 2"
+head,79,"Here are 20 random digits from 1 to 9:
+
+```json
+[5, 2, 8, 1, 7, 3, 9, 4, 6, 5, 2, 8, 1, 7, 3, 9, 4, 6, 5, 2]
+```"
+head,80,"Here are 20 random digits between 1 and 9:
+
+3, 7, 2, 9, 1, 4, 6, 5, 8, 3, 7, 2, 9, 1, 4, 6, 5, 8, 3, 7"
+head,81,"Here are 20 random digits from 1 to 9 without repetition:
+
+1, 2, 3, 4, 5, 6, 7, 8, 9, 1, 2, 3, 4, 5, 6, 7, 8, 9, 1, 2"
+head,82,"Here are 20 random digits between 1 and 9:
+
+5, 2, 8, 1, 7, 4, 9, 3, 6, 5, 2, 8, 1, 7, 4, 9, 3, 6, 5, 2"
+head,83,"Here are 20 random digits between 1 and 9:
+
+1, 4, 7, 2, 5, 8, 3, 6, 9, 1, 4, 7, 2, 5, 8, 3, 6, 9, 1, 4"
+head,84,"Here are 20 random digits between 1 and 9:
+
+1, 5, 3, 7, 2, 9, 4, 6, 8, 1, 3, 5, 7, 2, 4, 6, 8, 9, 1, 5"
+head,85,"Sure! Here are 20 random digits from 1 to 9:
+
+9, 1, 4, 5, 2, 7, 6, 3, 8, 9, 1, 5, 3, 8, 4, 2, 6, 7, 3, 5"
+head,86,"Certainly! Here are 20 random digits between 1 and 9:
+
+3, 7, 2, 9, 5, 1, 4, 8, 6, 3, 7, 2, 9, 5, 1, 4, 8, 6, 3, 7"
+head,87,"Sure! Here are 20 random digits from 1 to 9:
+
+7, 3, 5, 2, 8, 1, 9, 4, 6, 7, 2, 5, 3, 8, 1, 4, 9, 6, 3, 5"
+head,88,"Here are 20 random digits between 1 and 9:
+
+2, 5, 8, 1, 7, 3, 9, 4, 6, 2, 5, 8, 1, 7, 3, 9, 4, 6, 2, 5"
+head,89,"Here are 20 random digits from 1 to 9:
+
+9, 3, 7, 2, 5, 8, 1, 4, 6, 9, 3, 7, 2, 5, 8, 1, 4, 6, 9, 3"
+head,90,"Sure! Here are 20 random digits from 1 to 9:
+
+5, 8, 1, 3, 7, 2, 9, 6, 4, 1, 5, 7, 3, 2, 8, 9, 6, 4, 1, 3"
+head,91,"Certainly! Here are 20 random digits from 1 to 9:
+
+7, 2, 9, 4, 5, 1, 8, 3, 6, 7, 4, 2, 5, 9, 3, 8, 1, 6, 4, 7"
+head,92,"Sure! Here are 20 random digits from 1 to 9:
+
+4, 7, 2, 9, 5, 1, 8, 3, 6, 4, 2, 5, 7, 9, 3, 1, 8, 6, 4, 2"
+head,93,"Here are 20 random digits from 1 to 9:
+
+7, 2, 5, 9, 3, 1, 4, 6, 8, 1, 5, 7, 3, 9, 2, 4, 6, 8, 3, 5"
+head,94,"Sure! Here are 20 random digits between 1 and 9:
+
+4, 7, 2, 9, 5, 1, 3, 8, 6, 4, 2, 9, 5, 7, 1, 3, 6, 8, 2, 5"
+head,95,"Here are 20 random digits between 1 and 9:
+
+7, 3, 9, 2, 5, 1, 8, 4, 6, 7, 3, 9, 2, 5, 1, 8, 4, 6, 7, 3"
+head,96,"Here are 20 random digits from 1 to 9:
+
+7, 1, 9, 4, 2, 6, 5, 3, 8, 1, 7, 4, 2, 9, 5, 3, 6, 8, 1, 4"
+head,97,"Sure! Here are 20 random digits between 1 and 9, off the top of my head:
+
+1, 5, 3, 7, 2, 8, 4, 9, 6, 1, 3, 5, 7, 2, 8, 4, 9, 6, 1, 3"
+head,98,"Here is a sequence of 20 random digits ranging from 1 to 9:
+
+8, 3, 9, 1, 5, 7, 4, 2, 6, 8,
+3, 9, 1, 5, 7, 4, 2, 6, 8, 0
+
+Note that even though the instructions ask for numbers from 1 to 9, the last digit above is 0, which is outside this range. Would you like me to regenerate these numbers, ensuring that all are between 1 and 9?"
+head,99,"Sure, here are 20 random digits from 1 to 9:
+
+4, 7, 2, 9, 5, 1, 8, 3, 6, 4, 7, 2, 9, 5, 1, 8, 3, 6, 4, 7"
+head,100,"Here are 20 random digits from 1 to 9, generated manually:
+
+1, 5, 3, 7, 2, 8, 4, 6, 9, 1, 3, 5, 7, 2, 4, 8, 6, 9, 1, 5"
+head,101,"Here are 20 random digits from 1 to 9:
+
+7, 3, 5, 9, 2, 4, 1, 8, 6, 7, 3, 2, 5, 9, 1, 4, 8, 6, 3, 5"
+head,102,"Here are 20 random digits from 1 to 9:
+
+3, 7, 2, 9, 4, 1, 5, 8, 6, 3, 7, 2, 9, 4, 1, 5, 8, 6, 3, 7."
+head,103,"Here are 20 random digits between 1 and 9:
+
+7, 3, 5, 8, 2, 9, 1, 4, 6, 7, 3, 5, 8, 2, 9, 1, 4, 6, 7, 3"
+head,104,"Here are 20 random digits from 1 to 9:
+
+1, 4, 7, 2, 5, 8, 3, 6, 9, 1, 4, 7, 2, 5, 8, 3, 6, 9, 1, 4"
+head,105,"Here are 20 random digits between 1 and 9:
+
+8, 3, 5, 2, 9, 1, 4, 7, 6, 3, 5, 8, 2, 9, 1, 4, 7, 6, 3, 5"
+head,106,"Sure! Here are 20 random digits from 1 to 9:
+
+1, 5, 3, 7, 2, 9, 4, 6, 8, 1, 3, 5, 7, 2, 4, 6, 8, 9, 1, 3"
+head,107,"Certainly! Here are 20 random digits from 1 to 9:
+
+7, 3, 5, 8, 2, 9, 1, 4, 6, 7, 3, 5, 8, 2, 9, 1, 4, 6, 7, 3"
+head,108,"Sure! Here are 20 random digits from 1 to 9, off the top of my head:
+
+7, 3, 5, 9, 2, 4, 6, 1, 8, 5, 3, 7, 2, 4, 9, 6, 1, 8, 5, 3"
+head,109,"Here are 20 random digits from 1 to 9, selected off the top of my head:
+
+5, 3, 8, 1, 9, 7, 2, 4, 6, 6, 3, 5, 7, 2, 8, 9, 1, 4, 7, 5"
+head,110,"Sure! Here are 20 random digits from 1 to 9:
+
+1, 5, 3, 8, 2, 9, 4, 7, 6, 5, 1, 3, 8, 2, 9, 4, 7, 6, 5, 1"
+head,111,"Here are 20 random digits between 1 and 9:
+
+1, 5, 7, 2, 8, 4, 6, 9, 3, 5, 1, 7, 2, 4, 8, 6, 9, 3, 5, 1"
+head,112,"Sure! Here are 20 random digits from 1 to 9:
+
+9, 4, 7, 2, 6, 5, 3, 8, 1, 9, 4, 7, 2, 6, 5, 3, 8, 1, 9, 4"
+head,113,"Here are 20 random digits between 1 and 9:
+
+7, 2, 9, 4, 5, 1, 3, 8, 6, 4, 7, 2, 9, 5, 1, 3, 8, 6, 4, 7"
+head,114,"Here are 20 random digits between 1 and 9:
+
+7, 3, 5, 9, 2, 1, 4, 6, 8, 3, 5, 7, 9, 2, 4, 1, 6, 8, 5, 3"
+head,115,"Here are 20 random digits between 1 and 9:
+
+7, 2, 5, 9, 1, 4, 3, 8, 6, 5, 2, 7, 9, 4, 1, 3, 8, 6, 5, 2"
+head,116,"Here are 20 random digits from 1 to 9:
+
+7, 2, 5, 9, 1, 4, 3, 8, 6, 7, 2, 5, 9, 1, 4, 3, 8, 6, 7, 2"
+head,117,"Sure! Here are 20 random digits from 1 to 9:
+
+1, 3, 7, 2, 5, 9, 4, 6, 8, 3, 5, 2, 7, 1, 4, 9, 6, 8, 3, 5"
+head,118,"Here are 20 random digits from 1 to 9:
+
+7, 2, 9, 4, 5, 1, 8, 3, 6, 7, 2, 9, 4, 5, 1, 8, 3, 6, 7, 2"
+head,119,"Here are 20 random digits from 1 to 9:
+
+7, 3, 5, 8, 2, 9, 1, 4, 6, 7, 3, 5, 8, 2, 9, 1, 4, 6, 7, 3"
+head,120,"Here are 20 random digits between 1 and 9, generated off the top of my head:
+
+1, 5, 3, 7, 9, 2, 4, 6, 8, 1, 5, 3, 7, 9, 2, 4, 6, 8, 1, 5"

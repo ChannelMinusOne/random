@@ -6,3 +6,4 @@ __pycache__/
 *.lib
 *.pdb
 !results/*.csv
+!results/ais/*.csv
