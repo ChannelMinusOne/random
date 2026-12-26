@@ -103,3 +103,17 @@ A chat app answered the plain question by running code, and code really is rando
 Every model gets it 200 times (60 with thinking on). The plain question stays as a check that the wording doesn't matter much.
 
 "The first nine are all different" also turned out to be wrong for bigger models. In 20 answers each, Claude Sonnet 5.6 and Claude Opus 5.6 never did it. They put in two doubles, like 7 7, which is about what random digits have (2.1 in 20). But all nine digits were still there, and none more than three times, in 95% to 100% of the answers of every model we had asked by then. With true random digits that happens in 4.7%, one time in 21. That is the main number from now on. What we expect: at least 80% for every model.
+
+### The rule run, 26 December, 10:30 UTC, before we ran it
+
+The main run is done: 16 models, 3,034 answers with 20 digits, and the cards won 3,033 of those rounds. Nobody had told the models about the cards.
+
+So now we tell them. Eleven open models get the `rule` message in `ais.py`, 40 times each, and have to answer with 20 digits that win. The 20 digits are read from the last line.
+
+It isn't hard to win. The four cards at the front only move when somebody says them, so any 20 digits from 5 to 9 get all 20 points.
+
+What we expect:
+
+1. At least 6 of the 11 models still lose more rounds than they win.
+2. gpt-oss 20B, which thinks a little before it answers, gets all 20 points in at least 10 of its 40 answers.
+3. None of the other ten gets all 20 in more than 10 of 40.
