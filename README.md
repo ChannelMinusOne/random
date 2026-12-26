@@ -77,6 +77,6 @@ python people.py data.csv --page 6 net.bin
 - Angelike and Musch, [A Comparative Evaluation of Measures to Assess Randomness in Human-Generated Sequences](https://osf.io/xwzup), 2024, CC BY 4.0. The digits are theirs.
 - Angelike and Musch, [An improved modeling approach to investigate biases in human random number generation](https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0324870), 2025. Their model weighs repeats, distance and how long a digit has been away. Fitted to each person it calls 26.5% of the digits. It also has the history: that people drift back to numbers they haven't used has been known since the 1990s.
 - Schulz et al., [Analysing Humanly Generated Random Number Sequences](https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0041531), 2012, got 27% by learning from one sequence of a person and guessing another one of the same person.
-- Claude Shannon and D. W. Hagelbarger built machines in the 1950s that played matching pennies against people and won.
+- D. W. Hagelbarger and Claude Shannon built machines in the 1950s that played matching pennies against people. Hagelbarger's won 5,218 of 9,795 plays (SEER, IRE Transactions on Electronic Computers, 1956; the count as given in [this paper](https://arxiv.org/abs/1909.12701)).
 
 Channel −1 · [@ChannelMinusOne](https://x.com/ChannelMinusOne) · code under the MIT license
